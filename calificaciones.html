@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trabajo</title>
+  </head>
+  <body>
+    <h2>calificaciones</h2>
+    <form id="registroForm">
+      <label>nota1: <input type="number" id="nota1" required /></label><br />
+      <label>nota2: <input type="number" id="nota2" required /></label><br />
+      <label>nota3: <input type="number" id="nota3" required /></label><br />
+      <label>nota4: <input type="number" id="nota4" required /></label><br />
+      <label>nota5: <input type="number" id="nota5" required /></label><br />
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="mensaje"></div>
+    <script>
+      document
+        .getElementById('registroForm')
+        .addEventListener('submit', function (e) {
+          e.preventDefault();
+
+
+          const valor1 = parseInt(document.getElementById('nota1').value);
+          const valor2 = parseInt(document.getElementById('nota2').value);
+          const valor3 = parseInt(document.getElementById('nota3').value);
+          const valor4 = parseInt(document.getElementById('nota4').value);
+          const valor5 = parseInt(document.getElementById('nota5').value);
+
+          let array = [valor1, valor2, valor3, valor4, valor5];
+          let suma = 0;
+          array.forEach(nota=> {suma +=nota;});  
+          console.log(suma);   
+          let cantidad = array.length;
+          let promedio = suma  / cantidad;
+          document.getElementById('mensaje').textContent = promedio;
+
+           
+});
+
+    </script>
+  </body>
+</html>

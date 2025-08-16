@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trabajo</title>
+  </head>
+  <body>
+    <h2>Inversor de Texto</h2> 
+    <form id="searchForm">
+      <label>Palabra: <input type="text" id="palabra" required /></label><br />
+      <button type="submit">buscar</button>
+    </form>
+    <div id="mensaje"></div>
+    <script>
+
+document
+        .getElementById('searchForm')
+        .addEventListener('submit', function (e) {
+          e.preventDefault();
+          const palabra = document.getElementById('palabra').value;
+          const palabraInvertida = palabra.split('').reverse().join('');
+          document.getElementById(
+            'mensaje'
+          ).textContent = `La palabra invertida es: "${palabraInvertida}".`;
+        });
+            
+    </script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Trabajo</title>
+  </head>
+  <body>
+    <h2>clasificación de números</h2>
+    <form id="registroForm">
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="mensaje"></div>
+    <script>
+      document
+        .getElementById("registroForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+let numeros = [1, 2, 3, 4, 5];
+
+          let resultado = '';
+
+          numeros.forEach(numero => {
+              if (numero % 2 === 0) {
+                  resultado += `${numero} es par\n`;
+              } else {
+                  resultado += `${numero} es impar\n`;
+              }
+          });
+          document.getElementById('mensaje').textContent = resultado;
+    }
+);
+    </script>
+  </body>
+</html>
