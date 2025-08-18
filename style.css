@@ -1,0 +1,62 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #52b2b9;
+  margin: 0;
+  padding: 0;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+}
+
+h2 {
+  color: #333;
+}
+
+form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background: #5cb85c;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4cae4c;
+}
+
+#mensaje {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+
+
+.practica-1, .practica-2, .practica-3, .practica-4, .practica-5, .practica-6,
+ .practica-7, .practica-8, .practica-9, .practica-10 {
+  width: 90%;
+  max-width: 600px;
+}
