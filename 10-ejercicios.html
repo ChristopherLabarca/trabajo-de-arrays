@@ -15,19 +15,19 @@
 
 
         <h2>Juego de Adivinanza</h2>
-    <form id="registroForm">
+    <form id="AdivinanzaForm">
       <label>ingrese un numero: <input type="text" id="numero" required /></label><br />
       <button type="submit">Enviar</button>
     </form>
     <div id="mensaje"></div>
     <script>
 document
-      .getElementById('registroForm')
+      .getElementById('AdivinanzaForm')
       .addEventListener('submit', function (e) {
         e.preventDefault();
         const numero = parseInt(document.getElementById('numero').value);
         const numeroAleatorio = Math.floor(Math.random() * 100) + 1;
-        let mensaje = '';
+        let mensaje = '' ;
 
         if (numero === numeroAleatorio) {
           mensaje = `¡Felicidades! Adivinaste el número: ${numeroAleatorio}`;
@@ -46,22 +46,22 @@ document
 
     <section class="practica-2">
 
-          <h2>Inversor de Texto</h2> 
-    <form id="searchForm">
+          <h2>Inversor de Texto</h2>
+    <form id="InversorForm">
       <label>Palabra: <input type="text" id="palabra" required /></label><br />
       <button type="submit">buscar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje2"></div>
     <script>
 
 document
-        .getElementById('searchForm')
+        .getElementById('InversorForm')
         .addEventListener('submit', function (e) {
           e.preventDefault();
           const palabra = document.getElementById('palabra').value;
           const palabraInvertida = palabra.split('').reverse().join('');
           document.getElementById(
-            'mensaje'
+            'mensaje2'
           ).textContent = `La palabra invertida es: "${palabraInvertida}".`;
         });
             
@@ -79,7 +79,7 @@ document
       <label>Edad: <input type="number" id="edad" required /></label><br />
       <button type="submit">Enviar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje3"></div>
     <script>
       document
         .getElementById('registroForm')
@@ -88,7 +88,7 @@ document
           const nombre = document.getElementById('nombre').value;
           const edad = document.getElementById('edad').value;
           document.getElementById(
-            'mensaje'
+            'mensaje3'
           ).textContent = `¡Hola, ${nombre}! Tienes ${edad} años.`;
         });
     </script>
@@ -99,12 +99,12 @@ document
 
     <section class="practica-4">
 
-    <h2>Articulo que desea encontrar?</h2> 
+    <h2>Articulo que desea encontrar?</h2>
     <form id="searchForm">
       <label>Articulo: <input type="text" id="article" required /></label><br />
       <button type="submit">buscar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje4"></div>
     <script>
 
       let Articulo = [];
@@ -115,7 +115,7 @@ document
           e.preventDefault();
           const article = document.getElementById('article').value;
           document.getElementById(
-            'mensaje'
+            'mensaje4'
           ).textContent = `¡tenemos: ${article}!`;
           if (Articulo.includes(article)) {
             document.getElementById('mensaje').textContent = `¡tenemos: ${article}!`;
@@ -133,15 +133,15 @@ document
 
 
     <h2>Numeros Primos en un Rango</h2> 
-    <form id="searchForm">
+    <form id="primosForm">
       <label>Rango: <input type="text" id="rango" required /></label><br />
       <button type="submit">buscar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje5"></div>
     <script>
 
 document
-        .getElementById('searchForm')
+        .getElementById('primosForm')
         .addEventListener('submit', function (e) {
           e.preventDefault();
           const rango = document.getElementById('rango').value;
@@ -159,7 +159,7 @@ document
             }
           }
           document.getElementById(
-            'mensaje'
+            'mensaje5'
           ).textContent = `Los números primos hasta ${rango} son: ${numerosPrimos.join(', ')}.`;
         });
     </script>
@@ -171,15 +171,15 @@ document
     <section class="practica-6">
 
           <h2>Calculadora</h2>
-    <form id="registroForm">
+    <form id="calculadoraForm">
       <label>valor 1: <input type="number" id="valor1" required /></label><br />
       <label>valor 2: <input type="number" id="valor2" required /></label><br />
       <button type="submit">Enviar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje6"></div>
     <script>
       document
-        .getElementById('registroForm')
+        .getElementById('calculadoraForm')
         .addEventListener('submit', function (e) {
           e.preventDefault();
           const valor1 = document.getElementById('valor1').value;
@@ -189,7 +189,7 @@ document
           resultado += `El resultado de la resta es: ${parseFloat(valor1) - parseFloat(valor2)}\n`;
           resultado += `El resultado de la multiplicación es: ${parseFloat(valor1) * parseFloat(valor2)}\n`;
           resultado += `El resultado de la división es: ${parseFloat(valor1) / parseFloat(valor2)}`;
-          document.getElementById('mensaje').textContent = resultado;
+          document.getElementById('mensaje6').textContent = resultado;
 });
     </script>
     </section>
@@ -199,7 +199,7 @@ document
     <section class="practica-7">
 
           <h2>calificaciones</h2>
-    <form id="registroForm">
+    <form id="calificacionesForm">
       <label>nota1: <input type="number" id="nota1" required /></label><br />
       <label>nota2: <input type="number" id="nota2" required /></label><br />
       <label>nota3: <input type="number" id="nota3" required /></label><br />
@@ -207,10 +207,10 @@ document
       <label>nota5: <input type="number" id="nota5" required /></label><br />
       <button type="submit">Enviar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje7"></div>
     <script>
       document
-        .getElementById('registroForm')
+        .getElementById('calificacionesForm')
         .addEventListener('submit', function (e) {
           e.preventDefault();
 
@@ -227,7 +227,7 @@ document
           console.log(suma);   
           let cantidad = array.length;
           let promedio = suma  / cantidad;
-          document.getElementById('mensaje').textContent = promedio;
+          document.getElementById('mensaje7').textContent = promedio;
 
            
 });
@@ -240,13 +240,13 @@ document
     <section class="practica-8">
 
           <h2>clasificación de números</h2>
-    <form id="registroForm">
+    <form id="clasificacionForm">
       <button type="submit">Enviar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje8"></div>
     <script>
       document
-        .getElementById("registroForm")
+        .getElementById("clasificacionForm")
         .addEventListener("submit", function (e) {
           e.preventDefault();
 
@@ -261,7 +261,7 @@ let numeros = [1, 2, 3, 4, 5];
                   resultado += `${numero} es impar\n`;
               }
           });
-          document.getElementById('mensaje').textContent = resultado;
+          document.getElementById('mensaje8').textContent = resultado;
     }
 );
     </script>
@@ -272,23 +272,23 @@ let numeros = [1, 2, 3, 4, 5];
     <section class="practica-9">
 
           <h2>Cuantas vocales hay?</h2> 
-    <form id="searchForm">
+    <form id="vocalForm">
       <label>Palabra: <input type="text" id="palabra" required /></label><br />
       <button type="submit">buscar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje9"></div>
     <script>
 
 
         document
-            .getElementById('searchForm')
+            .getElementById('vocalForm')
             .addEventListener('submit', function (e) {
             e.preventDefault();
             const palabra = document.getElementById('palabra').value;
             const vocales = palabra.match(/[aeiouáéíóú]/gi);
             const cantidadVocales = vocales ? vocales.length : 0;
             document.getElementById(
-                'mensaje'
+                'mensaje9'
             ).textContent = `La palabra "${palabra}" tiene ${cantidadVocales} vocales.`;
             });
 
@@ -302,16 +302,16 @@ let numeros = [1, 2, 3, 4, 5];
     <section class="practica-10">
 
           <h2>Lista de Compras</h2>
-    <form id="registroForm">
+    <form id="listaComprasForm">
       <label>producto1: <input type="text" id="producto1" required /></label><br />
       <label>producto2: <input type="text" id="producto2" required /></label><br />
       <label>producto3: <input type="text" id="producto3" required /></label><br />
       <button type="submit">Enviar</button>
     </form>
-    <div id="mensaje"></div>
+    <div id="mensaje10"></div>
     <script>
       document
-        .getElementById('registroForm')
+        .getElementById('listaComprasForm')
         .addEventListener('submit', function (e) {
           e.preventDefault();
 let array = [];
@@ -321,9 +321,11 @@ let array = [];
           const valor2 = document.getElementById('producto2').value;
           const valor3 = document.getElementById('producto3').value;
           array.push(valor1, valor2, valor3);
-          document.getElementById('mensaje').textContent = array.join(', ');
+          document.getElementById('mensaje10').textContent = array.join(', ');
 });
     </script>
     </section>
+
+      <script src="./index.js"></script>
   </body>
 </html>
